@@ -1,0 +1,34 @@
+package com.CollectionsFrameWork.List.LinkedList;
+
+import java.util.ArrayList;
+import java.util.LinkedList;
+import java.util.List;
+
+//Get and Set Element in List
+public class LinkedListGetAndSetMethod {
+    public static void main(String[] args) {
+
+        // Creating a List
+        List<String> list = new LinkedList<String>();
+        // Adding elements in the List
+        list.add("Mango");
+        list.add("Apple");
+        list.add("Banana");
+        list.add("Grapes");
+        //Original LinkedList
+        System.out.println("Original LinkedList");
+        System.out.println(list);
+        // accessing the element
+        System.out.println("Returning element: " + list.get(1));// it will return the 2nd element, because index starts
+        // from 0
+        // changing the element
+        list.set(1, "Dates");
+        // Iterating the List element using for-each loop
+        for (String fruit : list)
+
+            System.out.println(fruit);
+        System.out.println("LinkedList after setting ne value at Index 1");
+
+
+    }
+}
